@@ -5,21 +5,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About | Woerld Web</title>
+
 <style>
 * { box-sizing: border-box; }
+
 body {
   margin: 0;
-  background: #222;
+  background: #000;
   color: white;
   font-family: Arial, Helvetica, sans-serif;
 }
+
 .page {
   min-height: 100vh;
-  background-image: url('images/about.jpg');
+  background-image: url('background.jpg');
   background-size: cover;
-  background-position: center;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   padding: 30px;
 }
+
 .identity {
   color: white;
   text-decoration: none;
@@ -27,32 +33,38 @@ body {
   letter-spacing: 1.5px;
   text-transform: uppercase;
 }
+
 .content {
   margin-top: 100px;
   max-width: 700px;
 }
+
 .portrait {
   width: 220px;
   height: 280px;
   object-fit: cover;
   background: rgba(255,255,255,0.15);
 }
+
 h1 {
   font-size: 42px;
   font-weight: normal;
   margin-top: 35px;
 }
+
 .bio {
   font-size: 14px;
   line-height: 1.8;
   max-width: 600px;
 }
+
 .cv {
   display: inline-block;
   margin-top: 20px;
   color: white;
   font-size: 13px;
 }
+
 .back {
   display: block;
   margin-top: 55px;
@@ -62,6 +74,7 @@ h1 {
 }
 </style>
 </head>
+
 <body>
 <main class="page">
 
