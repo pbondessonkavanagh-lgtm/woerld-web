@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patricia Bondesson Kavanagh's Woerld Web</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+      background: #222;
+      color: white;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .landing {
+      height: 100vh;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background-image: url('images/landing.jpg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+
+    .title {
+      font-size: clamp(24px, 4vw, 52px);
+      font-weight: normal;
+      letter-spacing: -1.5px;
+      line-height: 1.2;
+    }
+
+    .name {
+      font-size: clamp(11px, 1.2vw, 15px);
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+
+    .enter {
+      position: absolute;
+      bottom: 9%;
+      color: white;
+      text-decoration: none;
+      font-size: 13px;
+      letter-spacing: 2px;
+      transition: opacity 0.3s;
+    }
+
+    .enter:hover {
+      opacity: 0.5;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="landing">
+
+    <div class="name">
+      Patricia Bondesson Kavanagh's
+    </div>
+
+    <div class="title">
+      WOERLD WEB
+    </div>
+
+    <a class="enter" href="world.html">
+      ENTER ↗
+    </a>
+
+  </main>
+</body>
+</html>
