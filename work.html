@@ -43,17 +43,24 @@ body {
   text-align: left;
 }
 
+.identity:hover,
+h1:hover,
+.back:hover {
+  color: #000;
+}
+
 h1 {
   margin-top: 100px;
   font-family: 'Pirata One', serif;
   font-size: 34px;
   font-weight: 400;
   color: white;
+  transition: color 0.4s ease;
 }
 
 .entries {
   width: 100%;
-  max-width: 600px;
+  max-width: 650px;
   margin: 55px auto 0;
 }
 
@@ -61,48 +68,51 @@ h1 {
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-bottom: 65px;
+  margin-bottom: 75px;
 }
 
-.image-placeholder {
-  width: 320px;
-  height: 200px;
-  max-width: 100%;
-  background: rgba(255,255,255,0.12);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 10px;
-  letter-spacing: 1px;
-  margin-bottom: 20px;
+.entry-image {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  display: block;
+  margin-bottom: 22px;
 }
 
-.entry a {
+.entry-title {
   color: white;
-  text-decoration: underline;
   font-size: 13px;
-}
-
-.entry a:hover {
-  opacity: 0.6;
+  line-height: 1.6;
 }
 
 .description {
+  color: white;
   font-size: 12px;
-  margin-top: 9px;
-  line-height: 1.5;
+  line-height: 1.6;
+  margin-top: 5px;
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 1px;
+  transition: color 0.4s ease;
+}
+
+.project-link:hover {
+  color: #000;
 }
 
 .back {
   display: inline-block;
-  margin-top: 20px;
+  margin-top: 10px;
   color: white;
   text-decoration: none;
   font-size: 11px;
-}
-
-.back:hover {
-  opacity: 0.6;
+  transition: color 0.4s ease;
 }
 
 @media (max-width: 600px) {
@@ -114,9 +124,8 @@ h1 {
     margin-top: 75px;
   }
 
-  .image-placeholder {
-    width: 100%;
-    height: 180px;
+  .entry-image {
+    max-width: 100%;
   }
 }
 </style>
@@ -134,19 +143,48 @@ Patricia Bondesson Kavanagh's Woerld Web
 <section class="entries">
 
 <div class="entry">
-<div class="image-placeholder">IMAGE</div>
-<a href="#" target="_blank">Project title 01 ↗</a>
-<div class="description">
-Short description of the project.
+<img class="entry-image" src="IvyLee.jpeg" alt="Curation for Ivy Lee: Reeling of Disbelief">
+
+<div class="entry-title">
+Curation for Ivy Lee: Reeling of Disbelief
 </div>
+<div class="description">
+Gallery Gudmundsdottir, 2024
+</div>
+<a class="project-link" href="https://gallerygudmundsdottir.com/artists/40-ivy-lee/" target="_blank" rel="noopener noreferrer">LINK</a>
 </div>
 
 <div class="entry">
-<div class="image-placeholder">IMAGE</div>
-<a href="#" target="_blank">Project title 02 ↗</a>
-<div class="description">
-Short description of the project.
+<img class="entry-image" src="CODE03.png" alt="Concept Development for CODE 03">
+
+<div class="entry-title">
+Concept Development for CODE 03, 2024
 </div>
+<a class="project-link" href="https://www.code-magazine.net/" target="_blank" rel="noopener noreferrer">LINK</a>
+</div>
+
+<div class="entry">
+<img class="entry-image" src="SUB1.png" alt="Architectural Proposal: Natural History Museum Locarno">
+
+<div class="entry-title">
+Research for SUB, 2022
+</div>
+<div class="description">
+Architectural Proposal: Natural History Museum Locarno
+</div>
+<a class="project-link" href="https://sub.global/sub-snl" target="_blank" rel="noopener noreferrer">LINK</a>
+</div>
+
+<div class="entry">
+<img class="entry-image" src="SUB2.png" alt="Architectural Proposal: Tinne Young Museum">
+
+<div class="entry-title">
+Research for SUB, 2022
+</div>
+<div class="description">
+Architectural Proposal: Tinne Young Museum
+</div>
+<a class="project-link" href="https://sub.global/sub-tyk" target="_blank" rel="noopener noreferrer">LINK</a>
 </div>
 
 </section>
