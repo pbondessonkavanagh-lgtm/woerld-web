@@ -34,13 +34,32 @@ body {
 }
 
 .identity {
-  display: block;
+  position: absolute;
+  top: 25px;
+  left: 50%;
+  transform: translateX(-50%);
   color: white;
   text-decoration: none;
-  font-size: 10px;
+  font-size: 12px;
+  line-height: 1.5;
   letter-spacing: 1.5px;
-  text-transform: uppercase;
-  text-align: left;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.identity-name,
+.identity-title {
+  display: block;
+  font-size: 12px;
+}
+
+.identity-title {
+  font-family: 'Pirata One', cursive;
+  letter-spacing: 1.5px;
+}
+
+.identity:hover {
+  color: #000;
 }
 
 .content {
@@ -78,19 +97,6 @@ h1 {
   margin: 0 0 22px 0;
 }
 
-.cv {
-  display: inline-block;
-  margin-top: 5px;
-  color: white;
-  font-size: 12px;
-  text-decoration: none;
-  transition: color 0.4s ease;
-}
-
-.cv:hover {
-  color: #000;
-}
-
 .back {
   display: block;
   margin-top: 55px;
@@ -109,7 +115,7 @@ h1 {
   }
 
   .content {
-    margin-top: 75px;
+    margin-top: 100px;
   }
 
   .portrait {
@@ -123,7 +129,8 @@ h1 {
 <main class="page">
 
 <a class="identity" href="index.html">
-Patricia Bondesson Kavanagh's Woerld Web
+  <span class="identity-name">Patricia Bondesson Kavanagh's</span>
+  <span class="identity-title">Woerld Web</span>
 </a>
 
 <section class="content">
@@ -148,14 +155,13 @@ In my own practice, I dream worm dreams, and in the folds of their thousand-ribb
 
 </div>
 
-
-
 <a class="back" href="world.html">← BACK TO WOERLD WEB</a>
 
 </section>
 </main>
 </body>
 </html>
+
 
 
 
