@@ -40,13 +40,31 @@
 
     .identity {
       position: absolute;
-      top: 30px;
-      left: 30px;
+      top: 25px;
+      left: 50%;
+      transform: translateX(-50%);
       color: white;
       text-decoration: none;
-      font-size: 10px;
+      font-size: 12px;
+      line-height: 1.5;
       letter-spacing: 1.5px;
-      text-transform: uppercase;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .identity-name,
+    .identity-title {
+      display: block;
+      font-size: 12px;
+    }
+
+    .identity-title {
+      font-family: 'Pirata One', cursive;
+      letter-spacing: 1.5px;
+    }
+
+    .identity:hover {
+      color: black;
     }
 
     nav {
@@ -76,7 +94,8 @@
   <main class="world">
 
     <a class="identity" href="index.html">
-      Patricia Bondesson Kavanagh's Woerld Web
+      <span class="identity-name">Patricia Bondesson Kavanagh's</span>
+      <span class="identity-title">Woerld Web</span>
     </a>
 
     <nav>
@@ -89,4 +108,5 @@
   </main>
 </body>
 </html>
+
 
