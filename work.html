@@ -34,13 +34,28 @@ body {
 }
 
 .identity {
-  display: block;
+  position: absolute;
+  top: 25px;
+  left: 50%;
+  transform: translateX(-50%);
   color: white;
   text-decoration: none;
-  font-size: 10px;
+  font-size: 12px;
+  line-height: 1.5;
   letter-spacing: 1.5px;
-  text-transform: uppercase;
-  text-align: left;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.identity-name,
+.identity-title {
+  display: block;
+  font-size: 12px;
+}
+
+.identity-title {
+  font-family: 'Pirata One', cursive;
+  letter-spacing: 1.5px;
 }
 
 .identity:hover,
@@ -135,7 +150,8 @@ h1 {
 <main class="page">
 
 <a class="identity" href="index.html">
-Patricia Bondesson Kavanagh's Woerld Web
+  <span class="identity-name">Patricia Bondesson Kavanagh's</span>
+  <span class="identity-title">Woerld Web</span>
 </a>
 
 <h1>WORK</h1>
