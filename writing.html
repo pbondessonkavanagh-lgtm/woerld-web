@@ -11,7 +11,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
 
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -28,14 +30,17 @@ body {
   background-repeat: no-repeat;
   background-attachment: fixed;
   padding: 30px;
+  text-align: center;
 }
 
 .identity {
+  display: block;
   color: white;
   text-decoration: none;
   font-size: 10px;
   letter-spacing: 1.5px;
   text-transform: uppercase;
+  text-align: left;
 }
 
 .heading {
@@ -43,43 +48,34 @@ body {
   font-family: 'Pirata One', serif;
   font-size: 34px;
   font-weight: 400;
-  color: #888888;
-  transition: color 0.5s ease;
-}
-
-.heading:hover {
-  color: #000000;
+  color: white;
 }
 
 .entries {
-  margin-top: 40px;
-  max-width: 750px;
+  width: 100%;
+  max-width: 600px;
+  margin: 55px auto 0;
 }
 
 .entry {
   display: flex;
-  gap: 25px;
+  flex-direction: column;
   align-items: center;
-  padding: 18px 0;
-  border-bottom: 1px solid rgba(255,255,255,0.5);
+  margin-bottom: 65px;
 }
 
-.image-placeholder {
-  width: 120px;
-  height: 85px;
-  flex-shrink: 0;
-  background: rgba(255,255,255,0.15);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 10px;
-  letter-spacing: 1px;
+.entry-image {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 20px;
 }
 
 .entry a {
   color: white;
-  text-decoration: none;
-  font-size: 12px;
+  text-decoration: underline;
+  font-size: 13px;
 }
 
 .entry a:hover {
@@ -88,21 +84,35 @@ body {
 
 .description {
   font-size: 12px;
-  margin-top: 8px;
+  margin-top: 9px;
+  line-height: 1.5;
 }
 
 .back {
   display: inline-block;
-  margin-top: 50px;
+  margin-top: 20px;
   color: white;
   text-decoration: none;
   font-size: 11px;
 }
 
+.back:hover {
+  opacity: 0.6;
+}
+
 @media (max-width: 600px) {
-  .page { padding: 22px; }
-  .heading { margin-top: 75px; }
-  .image-placeholder { width: 85px; height: 70px; }
+  .page {
+    padding: 22px;
+  }
+
+  .heading {
+    margin-top: 75px;
+  }
+
+  .entry-image {
+    width: 170px;
+    height: 170px;
+  }
 }
 </style>
 </head>
@@ -119,18 +129,18 @@ Patricia Bondesson Kavanagh's Woerld Web
 <section class="entries">
 
 <div class="entry">
-<div class="image-placeholder">IMAGE</div>
-<div>
+<img class="entry-image" src="ammonite.png" alt="Ammonite spiral shell">
 <a href="#" target="_blank">Writing title 01 ↗</a>
-<div class="description">Short description or publication information.</div>
+<div class="description">
+Short description or publication information.
 </div>
 </div>
 
 <div class="entry">
-<div class="image-placeholder">IMAGE</div>
-<div>
+<img class="entry-image" src="ammonite.png" alt="Ammonite spiral shell">
 <a href="#" target="_blank">Writing title 02 ↗</a>
-<div class="description">Short description or publication information.</div>
+<div class="description">
+Short description or publication information.
 </div>
 </div>
 
@@ -141,3 +151,4 @@ Patricia Bondesson Kavanagh's Woerld Web
 </main>
 </body>
 </html>
+
