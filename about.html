@@ -45,7 +45,7 @@ body {
 
 .content {
   margin: 100px auto 0;
-  max-width: 600px;
+  max-width: 650px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -64,28 +64,31 @@ h1 {
   font-weight: 400;
   color: white;
   margin-top: 35px;
-  margin-bottom: 20px;
+  margin-bottom: 25px;
 }
 
 .bio {
   font-size: 13px;
   line-height: 1.8;
-  max-width: 500px;
+  max-width: 600px;
+  text-align: center;
 }
 
 .bio p {
-  margin: 0;
+  margin: 0 0 22px 0;
 }
 
 .cv {
   display: inline-block;
-  margin-top: 25px;
+  margin-top: 5px;
   color: white;
   font-size: 12px;
+  text-decoration: none;
+  transition: color 0.4s ease;
 }
 
 .cv:hover {
-  opacity: 0.6;
+  color: #000;
 }
 
 .back {
@@ -97,7 +100,7 @@ h1 {
 }
 
 .back:hover {
-  opacity: 0.6;
+  color: #000;
 }
 
 @media (max-width: 600px) {
@@ -107,6 +110,10 @@ h1 {
 
   .content {
     margin-top: 75px;
+  }
+
+  .portrait {
+    max-width: 100%;
   }
 }
 </style>
@@ -121,17 +128,24 @@ Patricia Bondesson Kavanagh's Woerld Web
 
 <section class="content">
 
-<img class="portrait" src="bat.jpeg" alt="Patricia Bondesson Kavanagh">
+<img class="portrait" src="bat.jpg" alt="Patricia Bondesson Kavanagh">
 
 <h1>ABOUT</h1>
 
 <div class="bio">
-<p>I am a writer, researcher and art historian specialising in the conceptual development and management of interdisciplinary projects, both my own and others.&#x20;
 
-Currently the Head of Research and Advocacy at Studio Julian Charrière, I have previously worked for and with Olafur Eliasson, Pan Daijing, Niklas Bildstein Zaar & SUB, Ottolinger, Fredrik Tjærandsen, Mathias Gramoso and Monica Bonvicini, among others.
-
-In my own practice, I dream worm dreams, and in the folds of their thousand-ribbed bodies, the world becomes thousandfold. Through speculative fiction, I investigate human and non-human encounters at their most porous and uncertain: the pests and parasites that resist control, refusing to be demoted like despots from the unwilling thrones of our bodies. Their insistence on inhabiting our interiors, our flesh, the linings of our clothes, bedsprings and floorboards, attics and basements, fantasies and nightmares, makes them a productive lens through which to examine the hominid condition and its human imaginaries.&#x20;
+<p>
+I am a writer, researcher and art historian specialising in the conceptual development and management of interdisciplinary projects, both my own and others.
 </p>
+
+<p>
+Currently the Head of Research and Advocacy at Studio Julian Charrière, I have previously worked for and with Olafur Eliasson, Pan Daijing, Niklas Bildstein Zaar &amp; SUB, Ottolinger, Fredrik Tjærandsen, Mathias Gramoso and Monica Bonvicini, among others.
+</p>
+
+<p>
+In my own practice, I dream worm dreams, and in the folds of their thousand-ribbed bodies, the world becomes thousandfold. Through speculative fiction, I investigate human and non-human encounters at their most porous and uncertain: the pests and parasites that resist control, refusing to be demoted like despots from the unwilling thrones of our bodies. Their insistence on inhabiting our interiors, our flesh, the linings of our clothes, bedsprings and floorboards, attics and basements, fantasies and nightmares, makes them a productive lens through which to examine the hominid condition and its human imaginaries.
+</p>
+
 </div>
 
 <a class="cv" href="https://www.linkedin.com/in/patricia-bondesson-kavanagh/" target="_blank" rel="noopener noreferrer">FURTHER DETAILS</a>
@@ -142,6 +156,7 @@ In my own practice, I dream worm dreams, and in the folds of their thousand-ribb
 </main>
 </body>
 </html>
+
 
 
 
