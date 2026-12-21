@@ -11,7 +11,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
 
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -28,19 +30,25 @@ body {
   background-repeat: no-repeat;
   background-attachment: fixed;
   padding: 30px;
+  text-align: center;
 }
 
 .identity {
+  display: block;
   color: white;
   text-decoration: none;
   font-size: 10px;
   letter-spacing: 1.5px;
   text-transform: uppercase;
+  text-align: left;
 }
 
 .content {
-  margin-top: 100px;
-  max-width: 700px;
+  margin: 100px auto 0;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .portrait {
@@ -54,26 +62,30 @@ h1 {
   font-family: 'Pirata One', serif;
   font-size: 34px;
   font-weight: 400;
-  color: #888888;
+  color: white;
   margin-top: 35px;
-  transition: color 0.5s ease;
-}
-
-h1:hover {
-  color: #000000;
+  margin-bottom: 20px;
 }
 
 .bio {
   font-size: 13px;
   line-height: 1.8;
-  max-width: 600px;
+  max-width: 500px;
+}
+
+.bio p {
+  margin: 0;
 }
 
 .cv {
   display: inline-block;
-  margin-top: 20px;
+  margin-top: 25px;
   color: white;
   font-size: 12px;
+}
+
+.cv:hover {
+  opacity: 0.6;
 }
 
 .back {
@@ -82,6 +94,20 @@ h1:hover {
   color: white;
   text-decoration: none;
   font-size: 11px;
+}
+
+.back:hover {
+  opacity: 0.6;
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 22px;
+  }
+
+  .content {
+    margin-top: 75px;
+  }
 }
 </style>
 </head>
@@ -100,8 +126,7 @@ Patricia Bondesson Kavanagh's Woerld Web
 <h1>ABOUT</h1>
 
 <div class="bio">
-<p>Patricia Bondesson Kavanagh is a writer and researcher working across contemporary art, culture and environmental thought.</p>
-<p>Further biographical information to follow.</p>
+<p>Patricia Bondesson Kavanagh is a writer, researcher and concept developer.</p>
 </div>
 
 <a class="cv" href="files/cv.pdf" target="_blank">CURRICULUM VITAE ↗</a>
