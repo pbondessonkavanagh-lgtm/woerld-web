@@ -29,37 +29,8 @@ body {
   background-position: center center;
   background-repeat: no-repeat;
   background-attachment: fixed;
-  padding: 30px;
+  padding: 30px 30px 40px;
   text-align: center;
-}
-
-.identity {
-  position: absolute;
-  top: 25px;
-  left: 50%;
-  transform: translateX(-50%);
-  color: white;
-  text-decoration: none;
-  font-size: 12px;
-  line-height: 1.5;
-  letter-spacing: 1.5px;
-  text-align: center;
-  white-space: nowrap;
-}
-
-.identity-name,
-.identity-title {
-  display: block;
-  font-size: 12px;
-}
-
-.identity-title {
-  font-family: 'Pirata One', cursive;
-  letter-spacing: 1.5px;
-}
-
-.identity:hover {
-  color: #000;
 }
 
 .content {
@@ -103,15 +74,38 @@ h1 {
   color: white;
   text-decoration: none;
   font-size: 11px;
+  transition: color 0.4s ease;
 }
 
 .back:hover {
   color: #000;
 }
 
+.identity {
+  display: block;
+  width: fit-content;
+  margin: 18px auto 0;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+  transition: color 0.4s ease;
+}
+
+.identity-title {
+  font-family: 'Pirata One', cursive;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+}
+
+.identity:hover {
+  color: #000;
+}
+
 @media (max-width: 600px) {
   .page {
-    padding: 22px;
+    padding: 22px 22px 40px;
   }
 
   .content {
@@ -127,11 +121,6 @@ h1 {
 
 <body>
 <main class="page">
-
-<a class="identity" href="index.html">
-  <span class="identity-name">Patricia Bondesson Kavanagh's</span>
-  <span class="identity-title">Woerld Web</span>
-</a>
 
 <section class="content">
 
@@ -157,10 +146,13 @@ In my own practice and on Woerld Web, I dream worm dreams, and in the folds of t
 
 <a class="back" href="world.html">← BACK TO WOERLD WEB</a>
 
+<a class="identity" href="index.html">Patricia Bondesson Kavanagh's <span class="identity-title">Woerld Web</span></a>
+
 </section>
 </main>
 </body>
 </html>
+
 
 
 
