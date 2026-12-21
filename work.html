@@ -29,39 +29,8 @@ body {
   background-position: center center;
   background-repeat: no-repeat;
   background-attachment: fixed;
-  padding: 30px;
+  padding: 30px 30px 40px;
   text-align: center;
-}
-
-.identity {
-  position: absolute;
-  top: 25px;
-  left: 50%;
-  transform: translateX(-50%);
-  color: white;
-  text-decoration: none;
-  font-size: 12px;
-  line-height: 1.5;
-  letter-spacing: 1.5px;
-  text-align: center;
-  white-space: nowrap;
-}
-
-.identity-name,
-.identity-title {
-  display: block;
-  font-size: 12px;
-}
-
-.identity-title {
-  font-family: 'Pirata One', cursive;
-  letter-spacing: 1.5px;
-}
-
-.identity:hover,
-h1:hover,
-.back:hover {
-  color: #000;
 }
 
 h1 {
@@ -71,6 +40,11 @@ h1 {
   font-weight: 400;
   color: white;
   transition: color 0.4s ease;
+}
+
+h1:hover,
+.back:hover {
+  color: #000;
 }
 
 .entries {
@@ -130,9 +104,31 @@ h1 {
   transition: color 0.4s ease;
 }
 
+.identity {
+  display: block;
+  width: fit-content;
+  margin: 18px auto 0;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+  transition: color 0.4s ease;
+}
+
+.identity-title {
+  font-family: 'Pirata One', cursive;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+}
+
+.identity:hover {
+  color: #000;
+}
+
 @media (max-width: 600px) {
   .page {
-    padding: 22px;
+    padding: 22px 22px 40px;
   }
 
   h1 {
@@ -148,11 +144,6 @@ h1 {
 
 <body>
 <main class="page">
-
-<a class="identity" href="index.html">
-  <span class="identity-name">Patricia Bondesson Kavanagh's</span>
-  <span class="identity-title">Woerld Web</span>
-</a>
 
 <h1>WORK</h1>
 
@@ -207,8 +198,11 @@ Architectural Proposal: Tinne Young Museum
 
 <a class="back" href="world.html">← BACK TO WOERLD WEB</a>
 
+<a class="identity" href="index.html">Patricia Bondesson Kavanagh's <span class="identity-title">Woerld Web</span></a>
+
 </main>
 </body>
 </html>
+
 
 
