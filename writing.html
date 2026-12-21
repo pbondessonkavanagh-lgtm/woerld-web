@@ -27,10 +27,26 @@
     .identity {
       position: absolute;
       top: 25px;
-      left: 30px;
+      left: 50%;
+      transform: translateX(-50%);
       font-size: 12px;
+      line-height: 1.5;
+      letter-spacing: 1.5px;
+      text-align: center;
       color: #ffffff;
       text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .identity-name,
+    .identity-title {
+      display: block;
+      font-size: 12px;
+    }
+
+    .identity-title {
+      font-family: 'Pirata One', cursive;
+      letter-spacing: 1.5px;
     }
 
     .identity:hover {
@@ -41,7 +57,7 @@
       width: 100%;
       max-width: 650px;
       margin: 0 auto;
-      padding: 100px 25px 80px;
+      padding: 145px 25px 80px;
       text-align: center;
     }
 
@@ -104,7 +120,10 @@
 
 <body>
 
-  <a class="identity" href="index.html">Patricia Bondesson Kavanagh's Woerld Web</a>
+  <a class="identity" href="index.html">
+    <span class="identity-name">Patricia Bondesson Kavanagh's</span>
+    <span class="identity-title">Woerld Web</span>
+  </a>
 
   <main class="content">
 
@@ -126,12 +145,12 @@
       <p>Show Note for Ottolinger SS25</p>
     </div>
 
-  <div class="entry">
-  <h2>
-    <a href="on-the-heavens.html"><strong><em>On the Heavens</em></strong></a>
-  </h2>
-  <p>Curator Essay for <em>Ivy Lee: Reeling of Disbelief</em>, 2024</p>
-</div>
+    <div class="entry">
+      <h2>
+        <a href="on-the-heavens.html"><strong><em>On the Heavens</em></strong></a>
+      </h2>
+      <p>Curator Essay for <em>Ivy Lee: Reeling of Disbelief</em>, 2024</p>
+    </div>
 
     <a class="back" href="world.html">BACK</a>
 
