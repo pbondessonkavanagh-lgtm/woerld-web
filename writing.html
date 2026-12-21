@@ -2,153 +2,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Writing | Woerld Web</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selected Writing</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
 
-<style>
-* {
-  box-sizing: border-box;
-}
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-body {
-  margin: 0;
-  background: #000;
-  color: white;
-  font-family: Arial, Helvetica, sans-serif;
-}
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-image: url('background.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
 
-.page {
-  min-height: 100vh;
-  background-image: url('background.jpg');
-  background-size: cover;
-  background-position: center center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  padding: 30px;
-  text-align: center;
-}
+    .identity {
+      position: absolute;
+      top: 25px;
+      left: 30px;
+      font-size: 12px;
+      color: #ffffff;
+      text-decoration: none;
+    }
 
-.identity {
-  display: block;
-  color: white;
-  text-decoration: none;
-  font-size: 10px;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  text-align: left;
-}
+    .identity:hover {
+      color: #000000;
+    }
 
-.heading {
-  margin-top: 100px;
-  font-family: 'Pirata One', serif;
-  font-size: 34px;
-  font-weight: 400;
-  color: white;
-}
+    .content {
+      width: 100%;
+      max-width: 650px;
+      margin: 0 auto;
+      padding: 100px 25px 80px;
+      text-align: center;
+    }
 
-.entries {
-  width: 100%;
-  max-width: 600px;
-  margin: 55px auto 0;
-}
+    h1 {
+      font-family: 'Pirata One', cursive;
+      font-size: 34px;
+      font-weight: normal;
+      line-height: 1.15;
+      margin: 0 0 55px;
+      color: #ffffff;
+    }
 
-.entry {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin-bottom: 65px;
-}
+    .entry {
+      margin-bottom: 65px;
+    }
 
-.entry-image {
-  width: 200px;
-  height: 200px;
-  object-fit: contain;
-  display: block;
-  margin-bottom: 20px;
-}
+    .entry-image {
+      width: 220px;
+      height: auto;
+      display: block;
+      margin: 0 auto 20px;
+    }
 
-.entry a {
-  color: white;
-  text-decoration: underline;
-  font-size: 13px;
-}
+    .entry h2 {
+      font-size: 15px;
+      font-weight: normal;
+      margin: 0 0 8px;
+      color: #ffffff;
+    }
 
-.entry a:hover {
-  opacity: 0.6;
-}
+    .entry p {
+      font-size: 13px;
+      line-height: 1.6;
+      margin: 0;
+      color: #ffffff;
+    }
 
-.description {
-  font-size: 12px;
-  margin-top: 9px;
-  line-height: 1.5;
-}
+    .back {
+      display: block;
+      margin-top: 60px;
+      font-size: 12px;
+      color: #ffffff;
+      text-decoration: none;
+    }
 
-.back {
-  display: inline-block;
-  margin-top: 20px;
-  color: white;
-  text-decoration: none;
-  font-size: 11px;
-}
-
-.back:hover {
-  opacity: 0.6;
-}
-
-@media (max-width: 600px) {
-  .page {
-    padding: 22px;
-  }
-
-  .heading {
-    margin-top: 75px;
-  }
-
-  .entry-image {
-    width: 170px;
-    height: 170px;
-  }
-}
-</style>
+    .back:hover {
+      color: #000000;
+    }
+  </style>
 </head>
 
 <body>
-<main class="page">
 
-<a class="identity" href="index.html">
-Patricia Bondesson Kavanagh's Woerld Web
-</a>
+  <a class="identity" href="index.html">Patricia Bondesson Kavanagh's Woerld Web</a>
 
-<h1 class="heading">WRITING</h1>
+  <main class="content">
 
-<section class="entries">
+    <h1>Selected<br>Writing</h1>
 
-<div class="entry">
-<img class="entry-image" src="ammonite.png" alt="Ammonite spiral shell">
-<a href="#" target="_blank">Writing title 01 ↗</a>
-<div class="description">
-Short description or publication information.
-</div>
-</div>
+    <div class="entry">
+      <img class="entry-image" src="ammonite.png" alt="Ammonite spiral shell">
+      <h2>Old Technology</h2>
+      <p>Exhibition Essay for <em>Mathias Gramoso: Rhetorical Silence</em>, 2026</p>
+    </div>
 
-<div class="entry">
-<img class="entry-image" src="ammonite.png" alt="Ammonite spiral shell">
-<a href="#" target="_blank">Writing title 02 ↗</a>
-<div class="description">
-Short description or publication information.
-</div>
-</div>
+    <div class="entry">
+      <img class="entry-image" src="ammonite.png" alt="Ammonite spiral shell">
+      <h2>Body in Transit</h2>
+      <p>Show Note for Ottolinger SS25</p>
+    </div>
 
-</section>
+    <a class="back" href="world.html">BACK</a>
 
-<a class="back" href="world.html">← BACK TO WOERLD WEB</a>
+  </main>
 
-</main>
 </body>
 </html>
 
