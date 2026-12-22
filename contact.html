@@ -8,7 +8,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Pinyon+Script&display=swap" rel="stylesheet">
 
 <style>
 * {
@@ -29,7 +29,7 @@ body {
   background-position: center center;
   background-repeat: no-repeat;
   background-attachment: fixed;
-  padding: 30px;
+  padding: 30px 30px 40px;
   position: relative;
   text-align: center;
 }
@@ -73,13 +73,23 @@ h1 {
   color: white;
 }
 
-.back {
+.footer {
   position: absolute;
-  bottom: 30px;
-  left: 30px;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.back {
+  display: block;
   color: white;
   text-decoration: none;
-  font-size: 11px;
+  font-family: 'Pinyon Script', cursive;
+  font-size: 22px;
+  white-space: nowrap;
   transition: color 0.4s ease;
 }
 
@@ -88,10 +98,8 @@ h1 {
 }
 
 .identity {
-  position: absolute;
-  bottom: 25px;
-  left: 50%;
-  transform: translateX(-50%);
+  display: block;
+  margin-top: 8px;
   color: white;
   text-decoration: none;
   font-size: 12px;
@@ -115,14 +123,15 @@ h1 {
     padding: 22px;
   }
 
-  .back {
+  .footer {
     bottom: 22px;
-    left: 22px;
-    font-size: 9px;
+  }
+
+  .back {
+    font-size: 21px;
   }
 
   .identity {
-    bottom: 22px;
     font-size: 10px;
     letter-spacing: 1px;
   }
@@ -160,13 +169,15 @@ INSTAGRAM ↗
 
 </section>
 
-<a class="back" href="world.html">← BACK TO WOERLD WEB</a>
-
+<div class="footer">
+<a class="back" href="world.html">Return Home?</a>
 <a class="identity" href="index.html">Patricia Bondesson Kavanagh's <span class="identity-title">Woerld Web</span></a>
+</div>
 
 </main>
 </body>
 </html>
+
 
 
 
