@@ -8,7 +8,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Pinyon+Script&display=swap" rel="stylesheet">
 
   <style>
     * {
@@ -59,11 +59,33 @@
       color: black;
     }
 
-    .identity {
+    .footer {
       position: absolute;
       bottom: 25px;
       left: 50%;
       transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .back {
+      display: block;
+      color: white;
+      text-decoration: none;
+      font-family: 'Pinyon Script', cursive;
+      font-size: 22px;
+      white-space: nowrap;
+      transition: color 0.4s ease;
+    }
+
+    .back:hover {
+      color: black;
+    }
+
+    .identity {
+      display: block;
+      margin-top: 8px;
       color: white;
       text-decoration: none;
       font-size: 12px;
@@ -81,6 +103,26 @@
     .identity:hover {
       color: black;
     }
+
+    @media (max-width: 600px) {
+      .footer {
+        bottom: 22px;
+      }
+
+      .back {
+        font-size: 21px;
+      }
+
+      .identity {
+        font-size: 10px;
+        letter-spacing: 1px;
+      }
+
+      .identity-title {
+        font-size: 10px;
+        letter-spacing: 1px;
+      }
+    }
   </style>
 </head>
 
@@ -94,7 +136,10 @@
       <a href="contact.html">CONTACT</a>
     </nav>
 
-    <a class="identity" href="index.html">Patricia Bondesson Kavanagh's <span class="identity-title">Woerld Web</span></a>
+    <div class="footer">
+      <a class="back" href="index.html">Return Home?</a>
+      <a class="identity" href="index.html">Patricia Bondesson Kavanagh's <span class="identity-title">Woerld Web</span></a>
+    </div>
 
   </main>
 </body>
