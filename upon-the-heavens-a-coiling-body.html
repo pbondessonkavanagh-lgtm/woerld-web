@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
   <title>Upon the Heavens, a Coiling Body</title>
 
   <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
@@ -13,10 +14,22 @@
       box-sizing: border-box;
     }
 
+    @font-face {
+      font-family: 'New Uncial';
+      src: url('NewUncial.otf') format('opentype');
+      font-weight: normal;
+      font-style: normal;
+    }
+
+    html {
+      background-color: #000000;
+    }
+
     body {
       margin: 0;
       min-height: 100vh;
-      background-image: url('background.jpg');
+      background-color: #000000;
+      background-image: url('forest2.webp');
       background-size: cover;
       background-position: center;
       background-attachment: fixed;
@@ -96,9 +109,11 @@
     .back {
       display: block;
       margin-top: 55px;
-      font-size: 12px;
+      font-size: 22px;
+      font-family: 'New Uncial', serif;
       color: #ffffff;
       text-decoration: none;
+      transition: color 0.4s ease;
     }
 
     .back:hover {
@@ -114,7 +129,7 @@
       display: block;
       color: #ffffff;
       text-decoration: none;
-      font-family: 'Pinyon Script', cursive;
+      font-family: 'New Uncial', serif;
       font-size: 22px;
       transition: color 0.4s ease;
     }
@@ -150,8 +165,6 @@
       }
     }
   </style>
-
-  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -236,8 +249,8 @@
 
         <p>But listen closely, there is a hiss. It whispers from underneath—below soil, below stratum, beneath core. It says that Time wields and it winds, but it does not idle.</p>
 
-        <p>And see, a new heron now nests her young along the riverbed. And see, crystalline beads of almost-born toadstools coagulate between the brown weeds. The world turns on a spindle, bringing new worshippers and new deities, inevitable and spirited. Their presence cuts the air like blades of grass in springtime. You enter the vortex and the void because there is nowhere else to go.</p> 
-        
+        <p>And see, a new heron now nests her young along the riverbed. And see, crystalline beads of almost-born toadstools coagulate between the brown weeds. The world turns on a spindle, bringing new worshippers and new deities, inevitable and spirited. Their presence cuts the air like blades of grass in springtime. You enter the vortex and the void because there is nowhere else to go.</p>
+
         <p>The world spirals, and forgets.</p>
 
         <p>But I remember.</p>
@@ -260,7 +273,7 @@
     </div>
 
     <div class="footer">
-      <a class="return" href="writing.html">Return Home?</a>
+      <a class="return" href="writing.html">retour</a>
       <a class="identity" href="index.html">Patricia Bondesson Kavanagh's <span class="identity-title">Woerld Web</span></a>
     </div>
 
@@ -268,3 +281,4 @@
 
 </body>
 </html>
+
